@@ -1,0 +1,89 @@
+/* Osnovni stilovi za lepši izgled */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0 20px;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0 20px 0;
+    background-color: #e6f2ff;
+}
+
+header h1 {
+    color: #004d00;
+    margin: 0 0 10px 0;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #006600;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h2 {
+    color: #004d00;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Galerija slika */
+.slike-galerija {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.slike-galerija img {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 8px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #004d00;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #006600;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #e6f2ff;
+    margin-top: 40px;
+}
